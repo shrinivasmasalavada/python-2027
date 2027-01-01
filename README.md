@@ -142,3 +142,72 @@ This repository will be regularly updated with coding exercises, experiments, no
 Build strong Python programming skills and apply them to real-world AI, Embedded Systems, Computer Vision, and Robotics applications.
 
 **2027 – Learn, Experiment, Build and Innovate.**
+
+ 4. Important Python learning resources
+
+
+Python Official Documentation
+docs.python.orgOfficial language reference and tutorials.
+
+
+
+
+Kaggle Learn
+Kaggle LearnPython, Pandas, ML and data practice.
+
+
+
+
+OpenCV
+OpenCV DocumentationComputer Vision and image processing.
+
+
+
+
+PyTorch
+PyTorch TutorialsDeep Learning and neural networks.
+
+
+
+
+ROS 2
+ROS DocumentationRobotics programming and applications.
+
+
+
+5. First 7 days Python plan
+Day	Topic
+01	Python setup and Hello World
+02	Variables and Data Types
+03	Operators
+04	Conditional Statements
+05	Loops
+06	Lists, Tuples and Dictionaries
+07	Functions
+6. Python projects for your engineering field
+
+
+Object Detection System
+
+Python + OpenCV + YOLO.
+
+
+
+
+IoT Sensor Dashboard
+
+Python + Raspberry Pi + SQLite.
+
+
+
+
+Edge AI Camera
+
+Python + Raspberry Pi 5 + ONNX Runtime.
+
+
+
+
+Robotics Application
+
+Python + ROS 2 + Gazebo.

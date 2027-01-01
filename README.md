@@ -72,3 +72,73 @@ A year-long journey of learning Python through daily coding practice, problem-so
 │
 └── Resources/
     └── learning-resources.md
+
+
+    # Python 2027 – Learning Journey
+
+Welcome to my Python Programming repository!
+
+This repository documents my journey of learning, practicing, experimenting, and building with Python throughout 2027.
+
+## 🎯 Objectives
+
+- Strengthen Python programming fundamentals.
+- Improve problem-solving and coding skills.
+- Explore Python libraries and frameworks.
+- Learn AI, Machine Learning and Deep Learning.
+- Develop Computer Vision applications.
+- Explore Embedded Systems and Edge AI.
+- Apply Python to Robotics and Automation.
+
+## 📚 Learning Topics
+
+1. Python Fundamentals
+2. Data Types and Data Structures
+3. Control Flow and Functions
+4. Object-Oriented Programming
+5. File Handling and Modules
+6. NumPy and Pandas
+7. Data Visualization
+8. Machine Learning
+9. Deep Learning
+10. Computer Vision and OpenCV
+11. Automation and Scripting
+12. Embedded Python and Raspberry Pi
+13. Robotics and ROS2
+14. Edge AI Applications
+
+## 🛠️ Tools & Technologies
+
+- Python 3
+- VS Code
+- Jupyter Notebook
+- NumPy
+- Pandas
+- Matplotlib
+- OpenCV
+- Scikit-learn
+- PyTorch
+- TensorFlow
+- Git and GitHub
+
+## 🤖 Engineering Applications
+
+Special focus on:
+
+- Embedded AI
+- Edge AI
+- Computer Vision
+- Robotics
+- IoT Automation
+- Raspberry Pi Applications
+- Real-time Image Processing
+
+## 📅 2027 Learning Progress
+
+This repository will be regularly updated with coding exercises, experiments, notes, useful resources, and practical projects.
+
+## 🌱 Goal
+
+Build strong Python programming skills and apply them to real-world AI, Embedded Systems, Computer Vision, and Robotics applications.
+
+**2027 – Learn, Experiment, Build and Innovate.**
